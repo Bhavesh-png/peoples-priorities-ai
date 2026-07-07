@@ -1,116 +1,90 @@
 <div align="center">
-  <img src="client/public/favicon.ico" alt="Logo" width="80" height="80">
-  <h3 align="center">People's Priorities AI</h3>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Right.png" alt="Animated Magnifying Glass" width="100" height="100" />
+  
+  <h1 align="center">People's Priorities AI</h1>
+  
   <p align="center">
-    Turning Citizens' Voices into Actionable Development Priorities.
+    <b>Turning Citizens' Voices into Actionable Development Priorities.</b>
     <br />
     <br />
-    <a href="https://github.com/your-username/peoples-priorities-ai/issues">Report Bug</a>
-    ·
-    <a href="https://github.com/your-username/peoples-priorities-ai/issues">Request Feature</a>
+    <a href="https://peoples-priorities-ai-git-main-bhavesh2007.vercel.app/"><strong>🔗 VIEW LIVE DEMO</strong></a>
+    <br />
+    <br />
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
+    <img src="https://img.shields.io/badge/NVIDIA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="NVIDIA AI" />
   </p>
 </div>
 
-## 🌟 About The Project
+<hr />
 
-**People's Priorities AI** is a civic engagement platform built for the **Build with AI: Code for Communities Hackathon**. 
+## 🌟 What is this?
+**People's Priorities AI** is a smart civic engagement platform built for the *Build with AI: Code for Communities Hackathon*. 
 
-It empowers citizens to submit local development requests through multiple mediums (text, voice, images). The platform then leverages advanced AI models to analyze these submissions, detect recurring civic problems, identify geographical hotspots, and cross-reference them with demographic and infrastructure data. The end goal is to provide Members of Parliament (MPs) and local government officials with data-driven, AI-recommended priority projects.
+It completely changes how governments and citizens interact. Instead of citizens waiting in lines or filling out complicated forms, they can simply talk, text, or send a photo of a problem to our AI. 
 
-### ✨ Key Features
+Our AI instantly analyzes the problem, categorizes it, finds the exact location, and puts it on a live heatmap for government officials to see!
 
-* **🎙️ Multi-modal Submissions:** Citizens can submit issues using text, voice recordings, or images.
-* **🧠 AI Issue Analysis:** Powered by NVIDIA NIM (LLaMA 3.1 70B & Vision models), the platform automatically extracts the problem, location, urgency, and categorizes the issue.
-* **🗺️ Real-time Geolocation Heatmap:** Visualizes problem hotspots across the constituency using interactive maps.
-* **📊 MP Analytics Dashboard:** A comprehensive, data-rich dashboard for government officials to track issues, view sentiment analysis, and monitor active government schemes.
-* **🎯 AI Priority Recommendations:** The AI automatically generates actionable project proposals (with budget estimates and timelines) based on the most critical citizen complaints.
-* **💬 AI Constituency Chatbot:** An intelligent assistant that helps officials query constituency data and development insights instantly.
-* **🌍 Multilingual Support:** Built-in AI translation ensures citizens can submit issues in their native languages.
-
-### 🛠️ Built With
-
-* **Frontend:** [React 19](https://react.dev/), [TypeScript](https://www.typescriptlang.org/), [Vite](https://vitejs.dev/)
-* **Styling & UI:** [Tailwind CSS](https://tailwindcss.com/), [Framer Motion](https://www.framer.com/motion/) (Animations), [Lucide Icons](https://lucide.dev/)
-* **Maps & Charts:** [React-Leaflet](https://react-leaflet.js.org/), [Recharts](https://recharts.org/)
-* **AI Integration:** [NVIDIA NIM API](https://build.nvidia.com/) (Llama 3.1 70B Instruct, Llama 3.2 90B Vision)
-* **Backend/Auth:** [Firebase](https://firebase.google.com/)
+## 🚀 See it in Action!
+You can view the fully working, live deployed version of the website here:
+👉 **[peoples-priorities-ai.vercel.app](https://peoples-priorities-ai-git-main-bhavesh2007.vercel.app/)**
 
 ---
 
-## 🚀 Getting Started
+## ✨ Magic Features
 
-Follow these steps to set up the project locally on your machine.
+### 1. 🎙️ Talk to the Government
+Citizens don't need to know how to navigate complex government websites. They can submit issues via:
+* **Text** (in any language!)
+* **Voice Notes** 
+* **Images** (Just take a picture of a broken road)
 
-### Prerequisites
+### 2. 🧠 NVIDIA AI Brain
+Powered by the cutting-edge **NVIDIA NIM API** (Llama 3.1 & Vision Models), our AI:
+* Automatically detects the urgency of the problem.
+* Extracts the exact location.
+* Reads images to understand exactly what is broken.
 
-* Node.js (v18 or higher)
-* npm or yarn
-* An NVIDIA API Key (for AI features)
-* A Firebase Project (for Auth & Database)
+### 3. 🗺️ Live 3D Hotspot Heatmap
+All complaints are instantly mapped on a real-time, interactive heatmap. If 50 people complain about water issues in one neighborhood, that area glows red, telling the government exactly where to focus.
 
-### Installation
+### 4. 📊 The MP Dashboard
+A beautiful, animated dashboard built for Members of Parliament. It automatically generates **Priority Projects** based on the most severe complaints, even estimating the budget and timeline using AI!
 
-1. **Clone the repository**
+---
+
+## 🛠️ How to run it yourself
+
+Want to run the code on your own computer? It's incredibly easy!
+
+1. **Download the code**
    ```bash
-   git clone https://github.com/your-username/peoples-priorities-ai.git
+   git clone https://github.com/Bhavesh-png/peoples-priorities-ai.git
    cd peoples-priorities-ai/client
    ```
 
-2. **Install NPM packages**
+2. **Install the dependencies**
    ```bash
    npm install
    ```
 
-3. **Configure Environment Variables**
-   Create a `.env` file in the `client` directory and add your API keys (see `.env.example` for reference):
+3. **Add your API Keys**
+   Create a `.env` file inside the `client` folder and paste your NVIDIA and Firebase keys:
    ```env
-   VITE_NVIDIA_API_KEY="your-nvidia-api-key"
-   
-   VITE_FIREBASE_API_KEY="your-firebase-api-key"
-   VITE_FIREBASE_AUTH_DOMAIN="your-domain.firebaseapp.com"
-   VITE_FIREBASE_PROJECT_ID="your-project-id"
-   VITE_FIREBASE_STORAGE_BUCKET="your-bucket.appspot.com"
-   VITE_FIREBASE_MESSAGING_SENDER_ID="your-sender-id"
-   VITE_FIREBASE_APP_ID="your-app-id"
+   VITE_NVIDIA_API_KEY="your-nvidia-key"
+   VITE_FIREBASE_API_KEY="your-firebase-key"
    ```
 
-4. **Start the Development Server**
+4. **Run it!**
    ```bash
    npm run dev
    ```
-   Open `http://localhost:5173` in your browser to view the application.
-
----
-
-## 📱 Screenshots
-
-*(Add your screenshots here before submitting!)*
-
-* **Landing Page:** `![Landing Page](path-to-image)`
-* **MP Dashboard:** `![Dashboard](path-to-image)`
-* **Hotspot Heatmap:** `![Heatmap](path-to-image)`
-* **Citizen Portal:** `![Portal](path-to-image)`
-
----
-
-## 🤝 Contributing
-
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
+   *Your website will open at `http://localhost:5173`!*
 
 ---
 
 <div align="center">
-  <b>Built with ❤️ for the Code for Communities Hackathon</b>
+  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Handshake.png" alt="Handshake" width="50" height="50" />
+  <p><b>Built with ❤️ for the Code for Communities Hackathon</b></p>
 </div>
